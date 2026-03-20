@@ -1,0 +1,87 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="360dp"
+    android:height="500dp"
+    android:viewportWidth="360"
+    android:viewportHeight="500">
+
+    <!-- ── OUTER BORDER ───────────────────────────────────── -->
+    <path android:fillColor="#C8A84B"
+        android:pathData="M10,0 L350,0 Q360,0 360,10 L360,490 Q360,500 350,500 L10,500 Q0,500 0,490 L0,10 Q0,0 10,0 Z"/>
+
+    <!-- ── CARD BACK BODY - deep blue ────────────────────── -->
+    <path android:fillColor="#1A3A8C"
+        android:pathData="M14,4 L346,4 Q356,4 356,14 L356,486 Q356,496 346,496 L14,496 Q4,496 4,486 L4,14 Q4,4 14,4 Z"/>
+
+    <!-- ── SWIRL BACKGROUND RINGS (concentric) ───────────── -->
+    <!-- Outermost swirl ring - slightly lighter blue -->
+    <path android:fillColor="#1E4AAC" android:fillAlpha="0.8"
+        android:pathData="M180,250 Q180,30 360,30 Q500,30 500,250 Q500,470 360,470 Q180,470 180,250 Q180,30 0,30 Q-140,30 -140,250 Q-140,470 0,470 Q180,470 180,250 Z"/>
+    <path android:fillColor="#1A3A8C"
+        android:pathData="M180,250 Q180,60 340,60 Q460,60 460,250 Q460,440 340,440 Q180,440 180,250 Q180,60 20,60 Q-100,60 -100,250 Q-100,440 20,440 Q180,440 180,250 Z"/>
+    <path android:fillColor="#1E4AAC" android:fillAlpha="0.6"
+        android:pathData="M180,250 Q180,90 320,90 Q420,90 420,250 Q420,410 320,410 Q180,410 180,250 Q180,90 40,90 Q-60,90 -60,250 Q-60,410 40,410 Q180,410 180,250 Z"/>
+    <path android:fillColor="#1A3A8C"
+        android:pathData="M180,250 Q180,115 305,115 Q390,115 390,250 Q390,385 305,385 Q180,385 180,250 Q180,115 55,115 Q-30,115 -30,250 Q-30,385 55,385 Q180,385 180,250 Z"/>
+    <path android:fillColor="#1E4AAC" android:fillAlpha="0.5"
+        android:pathData="M180,250 Q180,140 290,140 Q360,140 360,250 Q360,360 290,360 Q180,360 180,250 Q180,140 70,140 Q0,140 0,250 Q0,360 70,360 Q180,360 180,250 Z"/>
+    <path android:fillColor="#1A3A8C"
+        android:pathData="M180,250 Q180,162 274,162 Q332,162 332,250 Q332,338 274,338 Q180,338 180,250 Q180,162 86,162 Q28,162 28,250 Q28,338 86,338 Q180,338 180,250 Z"/>
+
+    <!-- ── POKÉBALL ────────────────────────────────────────── -->
+    <!-- Drop shadow -->
+    <path android:fillColor="#000000" android:fillAlpha="0.3"
+        android:pathData="M90,268 Q90,168 180,168 Q270,168 270,268 Q270,368 180,368 Q90,368 90,268 Z"/>
+    <!-- Ball outer -->
+    <path android:fillColor="#CCCCCC"
+        android:pathData="M94,260 Q94,164 180,164 Q266,164 266,260 Q266,356 180,356 Q94,356 94,260 Z"/>
+    <!-- Red top half -->
+    <path android:fillColor="#E53935"
+        android:pathData="M94,260 Q94,164 180,164 Q266,164 266,260 Z"/>
+    <!-- White bottom half -->
+    <path android:fillColor="#FAFAFA"
+        android:pathData="M94,260 Q94,356 180,356 Q266,356 266,260 Z"/>
+    <!-- Highlight on red -->
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.25"
+        android:pathData="M110,185 Q140,168 175,165 Q145,168 118,182 Z"/>
+    <!-- Center band - black -->
+    <path android:fillColor="#212121"
+        android:pathData="M94,252 L266,252 L266,268 L94,268 Z"/>
+    <!-- Center button ring - black -->
+    <path android:fillColor="#212121"
+        android:pathData="M155,244 Q155,224 180,224 Q205,224 205,244 Q205,276 180,276 Q155,276 155,244 Z"/>
+    <!-- Center button - white -->
+    <path android:fillColor="#F5F5F5"
+        android:pathData="M160,248 Q160,230 180,230 Q200,230 200,248 Q200,270 180,270 Q160,270 160,248 Z"/>
+    <!-- Center button inner circle -->
+    <path android:fillColor="#EEEEEE"
+        android:pathData="M166,252 Q166,238 180,238 Q194,238 194,252 Q194,266 180,266 Q166,266 166,252 Z"/>
+    <!-- Button highlight -->
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.7"
+        android:pathData="M168,238 Q176,234 185,236 Q178,234 174,234 Q171,234 168,238 Z"/>
+
+    <!-- ── POKÉMON LOGO ─────────────────────────────────────── -->
+    <!-- Yellow outline/shadow block for logo -->
+    <path android:fillColor="#FFD700"
+        android:pathData="M42,68 L318,68 Q328,68 330,78 L330,138 Q330,148 320,150 L40,150 Q30,150 28,140 L28,78 Q28,68 42,68 Z"/>
+    <path android:fillColor="#1A3A8C"
+        android:pathData="M44,72 L316,72 Q324,72 326,80 L326,136 Q326,144 318,146 L42,146 Q34,146 32,138 L32,80 Q32,72 44,72 Z"/>
+    <!-- Logo text block - yellow -->
+    <path android:fillColor="#FFD700"
+        android:pathData="M48,78 L312,78 Q318,78 320,84 L320,130 Q320,136 314,138 L46,138 Q40,138 38,132 L38,84 Q38,78 48,78 Z"/>
+    <!-- Blue stroke on logo text -->
+    <path android:fillColor="#1565C0" android:fillAlpha="0.15"
+        android:pathData="M48,78 L312,78 Q318,78 320,84 L320,88 L38,88 L38,84 Q38,78 48,78 Z"/>
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.08"
+        android:pathData="M180,250 Q180,120 300,250 Q180,380 60,250 Q180,120 180,250 Z"/>
+
+    <!-- ── BOTTOM POKÉMON LOGO (upside-down) ─────────────────── -->
+    <path android:fillColor="#FFD700"
+        android:pathData="M42,350 L318,350 Q328,350 330,360 L330,420 Q330,430 320,432 L40,432 Q30,432 28,422 L28,360 Q28,350 42,350 Z"/>
+    <path android:fillColor="#1A3A8C"
+        android:pathData="M44,354 L316,354 Q324,354 326,362 L326,418 Q326,426 318,428 L42,428 Q34,428 32,420 L32,362 Q32,354 44,354 Z"/>
+    <path android:fillColor="#FFD700"
+        android:pathData="M48,360 L312,360 Q318,360 320,366 L320,412 Q320,418 314,420 L46,420 Q40,420 38,414 L38,366 Q38,360 48,360 Z"/>
+    <path android:fillColor="#1565C0" android:fillAlpha="0.15"
+        android:pathData="M38,408 L320,408 L320,412 Q320,418 314,420 L46,420 Q40,420 38,414 Z"/>
+
+</vector>

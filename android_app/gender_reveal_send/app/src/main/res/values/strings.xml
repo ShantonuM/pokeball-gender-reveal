@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Karem &amp; Shantonu\nBaby Gender Reveal</string>
+    <string name="btn_girl">👧 Girl</string>
+    <string name="btn_boy">👦 Boy</string>
+
+    <!-- Girl card text -->
+    <string name="card_girl_name">Baby Girl</string>
+    <string name="card_girl_hp">HP ♥ ∞</string>
+    <string name="card_girl_type1">✦ FAIRY</string>
+    <string name="card_girl_type2">✦ LOVE</string>
+    <string name="card_girl_move1_name">Giggle Burst</string>
+    <string name="card_girl_move1_dmg">20</string>
+    <string name="card_girl_move1_desc">Fills the room with warmth. All nearby allies gain +10 happiness.</string>
+    <string name="card_girl_move2_name">Princess Radiance</string>
+    <string name="card_girl_move2_dmg">60</string>
+    <string name="card_girl_move2_desc">Unleashes a dazzling burst of pink energy. Opponent is charmed.</string>
+    <string name="card_girl_flavor">Discovered on a magical evening surrounded by love, laughter, and happy tears. Karem &amp; Shantonu, 2025.</string>
+    <string name="card_girl_number">No. 001 · Baby Pokémon · HT: Tiny · WT: Perfect</string>
+
+    <!-- Boy card text -->
+    <string name="card_boy_name">Baby Boy</string>
+    <string name="card_boy_hp">HP ♦ ∞</string>
+    <string name="card_boy_type1">✦ WATER</string>
+    <string name="card_boy_type2">✦ BRAVE</string>
+    <string name="card_boy_move1_name">Rocket Launch</string>
+    <string name="card_boy_move1_dmg">20</string>
+    <string name="card_boy_move1_desc">Blasts off with unstoppable energy. Sets hearts soaring everywhere.</string>
+    <string name="card_boy_move2_name">Adventure Roar</string>
+    <string name="card_boy_move2_dmg">60</string>
+    <string name="card_boy_move2_desc">A thunderous declaration of arrival. The whole world stops to listen.</string>
+    <string name="card_boy_flavor">Discovered on a magical evening surrounded by love, laughter, and happy tears. Karem &amp; Shantonu, 2025.</string>
+    <string name="card_boy_number">No. 001 · Baby Pokémon · HT: Tiny · WT: Perfect</string>
+</resources>

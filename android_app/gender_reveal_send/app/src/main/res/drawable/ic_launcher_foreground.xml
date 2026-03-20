@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Pink top half -->
+    <path
+        android:fillColor="#E8306A"
+        android:pathData="M54,54 m-40,0 a40,40 0 0,1 80,0 Z" />
+
+    <!-- Blue bottom half -->
+    <path
+        android:fillColor="#1565C0"
+        android:pathData="M14,54 a40,40 0 0,0 80,0 Z" />
+
+    <!-- Center divider line -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M14,51 H94 V57 H14 Z" />
+
+    <!-- Center circle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,54 m-10,0 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0" />
+    <path
+        android:fillColor="#888888"
+        android:pathData="M54,54 m-6,0 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0" />
+
+</vector>

@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/rootLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_dark">
+
+    <!-- Countdown label shown before the card flips in -->
+    <TextView
+        android:id="@+id/tvCountdown"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textColor="@color/white"
+        android:textSize="72sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!--
+        Card container - hidden until reveal.
+        Uses ConstraintLayout so all text overlays can be positioned
+        relative to the card edges with guideline-based percentages.
+    -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/cardContainer"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:visibility="invisible"
+        android:scaleX="0"
+        android:scaleY="0"
+        android:elevation="8dp"
+        android:clickable="true"
+        android:focusable="true"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintDimensionRatio="400:560"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginTop="24dp"
+        android:layout_marginBottom="24dp">
+
+        <!-- Horizontal guidelines (% from top) -->
+        <androidx.constraintlayout.widget.Guideline android:id="@+id/glTop4"    android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" app:layout_constraintGuide_percent="0.04" />
+        <androidx.constraintlayout.widget.Guideline android:id="@+id/glTop4p5"  android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" app:layout_constraintGuide_percent="0.045" />
+        <androidx.constraintlayout.widget.Guideline android:id="@+id/glArtCenter"  android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" app:layout_constraintGuide_percent="0.30" />
+        <androidx.constraintlayout.widget.Guideline android:id="@+id/glTop51"   android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" app:layout_constraintGuide_percent="0.51" />
+        <androidx.constraintlayout.widget.Guideline android:id="@+id/glTop57"   android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" app:layout_constraintGuide_percent="0.575" />
+        <androidx.constraintlayout.widget.Guideline android:id="@+id/glTop60"   android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" app:layout_constraintGuide_percent="0.60" />
+        <androidx.constraintlayout.widget.Guideline android:id="@+id/glTop65"   android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" app:layout_constraintGuide_percent="0.655" />
+        <androidx.constraintlayout.widget.Guideline android:id="@+id/glTop68"   android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" app:layout_constraintGuide_percent="0.68" />
+        <androidx.constraintlayout.widget.Guideline android:id="@+id/glBot13"   android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" app:layout_constraintGuide_percent="0.87" />
+        <androidx.constraintlayout.widget.Guideline android:id="@+id/glBot4"    android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" app:layout_constraintGuide_percent="0.96" />
+
+        <!-- Vertical guidelines (% from start) -->
+        <androidx.constraintlayout.widget.Guideline android:id="@+id/glStart6"  android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical" app:layout_constraintGuide_percent="0.06" />
+        <androidx.constraintlayout.widget.Guideline android:id="@+id/glStart25" android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical" app:layout_constraintGuide_percent="0.25" />
+        <androidx.constraintlayout.widget.Guideline android:id="@+id/glEnd6"    android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical" app:layout_constraintGuide_percent="0.94" />
+        <androidx.constraintlayout.widget.Guideline android:id="@+id/glEnd7"    android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical" app:layout_constraintGuide_percent="0.93" />
+
+        <!-- Card background SVG -->
+        <ImageView
+            android:id="@+id/ivCard"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:scaleType="fitXY"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- Card name (top-left of banner) -->
+        <TextView
+            android:id="@+id/tvCardName"
+            android:visibility="invisible"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/white"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:shadowColor="#00000099"
+            android:shadowDx="1"
+            android:shadowDy="1"
+            android:shadowRadius="2"
+            app:layout_constraintTop_toBottomOf="@id/glTop4"
+            app:layout_constraintStart_toEndOf="@id/glStart6" />
+
+        <!-- HP (top-right of banner) -->
+        <TextView
+            android:id="@+id/tvCardHp"
+            android:visibility="invisible"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#1A1A1A"
+            android:textSize="10sp"
+            android:textStyle="bold"
+            app:layout_constraintTop_toBottomOf="@id/glTop4p5"
+            app:layout_constraintEnd_toStartOf="@id/glEnd6" />
+
+        <!-- Type badges row -->
+        <LinearLayout
+            android:id="@+id/layoutTypes"
+            android:visibility="invisible"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            app:layout_constraintTop_toBottomOf="@id/glTop51"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <TextView
+                android:id="@+id/tvType1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/white"
+                android:textSize="9sp"
+                android:textStyle="bold"
+                android:layout_marginEnd="12dp" />
+
+            <TextView
+                android:id="@+id/tvType2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/white"
+                android:textSize="9sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+        <!-- Move 1 name -->
+        <TextView
+            android:id="@+id/tvMove1Name"
+            android:visibility="invisible"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#1A1A1A"
+            android:textSize="9sp"
+            android:textStyle="bold"
+            app:layout_constraintTop_toBottomOf="@id/glTop57"
+            app:layout_constraintStart_toEndOf="@id/glStart25" />
+
+        <!-- Move 1 damage -->
+        <TextView
+            android:id="@+id/tvMove1Dmg"
+            android:visibility="invisible"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#1A1A1A"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            app:layout_constraintTop_toBottomOf="@id/glTop57"
+            app:layout_constraintEnd_toStartOf="@id/glEnd7" />
+
+        <!-- Move 1 description -->
+        <TextView
+            android:id="@+id/tvMove1Desc"
+            android:visibility="invisible"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:textColor="#333333"
+            android:textSize="6sp"
+            android:maxLines="2"
+            app:layout_constraintTop_toBottomOf="@id/glTop60"
+            app:layout_constraintStart_toEndOf="@id/glStart25"
+            app:layout_constraintEnd_toStartOf="@id/glEnd6" />
+
+        <!-- Move 2 name -->
+        <TextView
+            android:id="@+id/tvMove2Name"
+            android:visibility="invisible"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#1A1A1A"
+            android:textSize="9sp"
+            android:textStyle="bold"
+            app:layout_constraintTop_toBottomOf="@id/glTop65"
+            app:layout_constraintStart_toEndOf="@id/glStart25" />
+
+        <!-- Move 2 damage -->
+        <TextView
+            android:id="@+id/tvMove2Dmg"
+            android:visibility="invisible"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#1A1A1A"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            app:layout_constraintTop_toBottomOf="@id/glTop65"
+            app:layout_constraintEnd_toStartOf="@id/glEnd7" />
+
+        <!-- Move 2 description -->
+        <TextView
+            android:id="@+id/tvMove2Desc"
+            android:visibility="invisible"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:textColor="#333333"
+            android:textSize="6sp"
+            android:maxLines="2"
+            app:layout_constraintTop_toBottomOf="@id/glTop68"
+            app:layout_constraintStart_toEndOf="@id/glStart25"
+            app:layout_constraintEnd_toStartOf="@id/glEnd6" />
+
+        <!-- Flavor text -->
+        <TextView
+            android:id="@+id/tvFlavor"
+            android:visibility="invisible"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:textColor="#333333"
+            android:textSize="6sp"
+            android:gravity="center"
+            android:fontFamily="serif"
+            android:textStyle="italic"
+            android:maxLines="3"
+            app:layout_constraintTop_toBottomOf="@id/glBot13"
+            app:layout_constraintStart_toEndOf="@id/glStart6"
+            app:layout_constraintEnd_toStartOf="@id/glEnd6" />
+
+        <!-- Card number -->
+        <TextView
+            android:id="@+id/tvCardNumber"
+            android:visibility="invisible"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#555555"
+            android:textSize="5sp"
+            app:layout_constraintTop_toBottomOf="@id/glBot4"
+            app:layout_constraintStart_toEndOf="@id/glStart6" />
+
+        <!-- Reveal text centred in the art frame -->
+        <TextView
+            android:id="@+id/tvRevealText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:visibility="invisible"
+            android:textColor="#FFFFFF"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:shadowColor="#CC000000"
+            android:shadowDx="2"
+            android:shadowDy="2"
+            android:shadowRadius="4"
+            app:layout_constraintTop_toBottomOf="@id/glArtCenter"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <!-- Tap anywhere to dismiss hint -->
+    <TextView
+        android:id="@+id/tvDismissHint"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Swipe to flip card"
+        android:textColor="@color/status_text"
+        android:textSize="13sp"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginBottom="8dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

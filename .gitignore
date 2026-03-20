@@ -1,0 +1,25 @@
+# Gradle & Build Tools
+.gradle/
+build/
+app/build/
+
+# Local Configuration
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.hprof
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Output Files
+*.apk
+*.aab
+output-metadata.json
+
+# Security & OS
+*.jks
+*.keystore
+.DS_Store
