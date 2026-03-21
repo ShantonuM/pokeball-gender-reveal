@@ -50,17 +50,17 @@ class MainActivity : AppCompatActivity()
     private val SPP_UUID = UUID.fromString("00001101-0000-1000-8000-00805F9B34FB")
 
     /* MAC address of the Pokéball ESP32 */
-    // private val POKEBALL_MAC = "B0:CB:D8:E9:77:46"
-    private val POKEBALL_MAC = "70:4B:CA:27:B8:E2"
+    private val POKEBALL_MAC = "B0:CB:D8:E9:77:46"
+    // private val POKEBALL_MAC = "70:4B:CA:27:B8:E2"
 
     /* Interval between each spammed byte, in ms */
     private val SPAM_INTERVAL_MS = 10L
 
     /*
      * How long after the user confirms a gender before the card reveal screen
-     * launches. Set to 40 seconds to match the Pokéball countdown + open time.
+     * launches. Set to 30 seconds to match the Pokéball countdown + open time.
      */
-    private val CARD_REVEAL_DELAY_MS = 10_000L
+    private val CARD_REVEAL_DELAY_MS = 30_000L
 
     private val TAG = "GenderReveal"
 

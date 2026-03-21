@@ -99,7 +99,7 @@ class CardRevealActivity : AppCompatActivity()
             binding.tvMove2Desc.text   = getString(R.string.card_girl_move2_desc)
             binding.tvFlavor.text      = getString(R.string.card_girl_flavor)
             binding.tvCardNumber.text  = getString(R.string.card_girl_number)
-            binding.tvRevealText.text  = "It's a girl"
+            binding.tvRevealText.text  = "It's a girl!! \uD83D\uDC67"
         }
         else
         {
@@ -115,7 +115,7 @@ class CardRevealActivity : AppCompatActivity()
             binding.tvMove2Desc.text   = getString(R.string.card_boy_move2_desc)
             binding.tvFlavor.text      = getString(R.string.card_boy_flavor)
             binding.tvCardNumber.text  = getString(R.string.card_boy_number)
-            binding.tvRevealText.text  = "It's a boy"
+            binding.tvRevealText.text  = "It's a boy!! \uD83D\uDC66"
         }
     }
 

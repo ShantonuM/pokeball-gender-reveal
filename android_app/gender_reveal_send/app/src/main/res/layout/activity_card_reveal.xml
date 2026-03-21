@@ -61,7 +61,7 @@
 
         <!-- Vertical guidelines (% from start) -->
         <androidx.constraintlayout.widget.Guideline android:id="@+id/glStart6"  android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical" app:layout_constraintGuide_percent="0.06" />
-        <androidx.constraintlayout.widget.Guideline android:id="@+id/glStart25" android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical" app:layout_constraintGuide_percent="0.25" />
+        <androidx.constraintlayout.widget.Guideline android:id="@+id/glStart30" android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical" app:layout_constraintGuide_percent="0.30" />
         <androidx.constraintlayout.widget.Guideline android:id="@+id/glEnd6"    android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical" app:layout_constraintGuide_percent="0.94" />
         <androidx.constraintlayout.widget.Guideline android:id="@+id/glEnd7"    android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical" app:layout_constraintGuide_percent="0.93" />
 
@@ -142,10 +142,10 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:textColor="#1A1A1A"
-            android:textSize="9sp"
+            android:textSize="8sp"
             android:textStyle="bold"
             app:layout_constraintTop_toBottomOf="@id/glTop57"
-            app:layout_constraintStart_toEndOf="@id/glStart25" />
+            app:layout_constraintStart_toEndOf="@id/glStart30" />
 
         <!-- Move 1 damage -->
         <TextView
@@ -154,7 +154,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:textColor="#1A1A1A"
-            android:textSize="11sp"
+            android:textSize="10sp"
             android:textStyle="bold"
             app:layout_constraintTop_toBottomOf="@id/glTop57"
             app:layout_constraintEnd_toStartOf="@id/glEnd7" />
@@ -166,10 +166,10 @@
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:textColor="#333333"
-            android:textSize="6sp"
+            android:textSize="5sp"
             android:maxLines="2"
             app:layout_constraintTop_toBottomOf="@id/glTop60"
-            app:layout_constraintStart_toEndOf="@id/glStart25"
+            app:layout_constraintStart_toEndOf="@id/glStart30"
             app:layout_constraintEnd_toStartOf="@id/glEnd6" />
 
         <!-- Move 2 name -->
@@ -179,10 +179,10 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:textColor="#1A1A1A"
-            android:textSize="9sp"
+            android:textSize="8sp"
             android:textStyle="bold"
             app:layout_constraintTop_toBottomOf="@id/glTop65"
-            app:layout_constraintStart_toEndOf="@id/glStart25" />
+            app:layout_constraintStart_toEndOf="@id/glStart30" />
 
         <!-- Move 2 damage -->
         <TextView
@@ -191,7 +191,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:textColor="#1A1A1A"
-            android:textSize="11sp"
+            android:textSize="10sp"
             android:textStyle="bold"
             app:layout_constraintTop_toBottomOf="@id/glTop65"
             app:layout_constraintEnd_toStartOf="@id/glEnd7" />
@@ -203,10 +203,10 @@
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:textColor="#333333"
-            android:textSize="6sp"
+            android:textSize="5sp"
             android:maxLines="2"
             app:layout_constraintTop_toBottomOf="@id/glTop68"
-            app:layout_constraintStart_toEndOf="@id/glStart25"
+            app:layout_constraintStart_toEndOf="@id/glStart30"
             app:layout_constraintEnd_toStartOf="@id/glEnd6" />
 
         <!-- Flavor text -->
