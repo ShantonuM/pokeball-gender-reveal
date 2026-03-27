@@ -39,28 +39,18 @@
  ******************************************************************************/
 
 #define DEBUG_MODE             1
-#define TEST_MODE_TOUCHES      1
 #define TEST_MODE_BT_NCD       0
-#define TEST_MODE_MACBOOK_BT   0
 #define TEST_MODE_ACTUATOR_DIS 0
 
 /* Set 'g' for a pink reveal, 'b' for a blue reveal */
 #define BABY_GENDER_GIRL 'g'
 #define BABY_GENDER_BOY  'b'
 
-/*
- * Capacitive touch pins.
- * NOTE: Print touchRead() to Serial and set TOUCH_THRESHOLD to sit between
- *       the open-air (~40-80) and contact (~5-15) raw readings of the pads.
- */
-#define TOUCH_PIN_A T4     /* GPIO D13  - right pad */
-#define TOUCH_PIN_B T5     /* GPIO D12  - left pad */
+/* Capacitive touch pins */
+#define TOUCH_PIN_A T4 /* GPIO D13 */
+#define TOUCH_PIN_B T5 /* GPIO D12 */
 
-#if TEST_MODE_TOUCHES
-#define TOUCH_THRESHOLD 500
-#else
-#define TOUCH_THRESHOLD 30 /* lower = more sensitive */
-#endif
+#define TOUCH_THRESHOLD  500
 
 /*
  * WS2812B ring.
@@ -68,12 +58,12 @@
  * NEO_GRB + NEO_KHZ800 - no changes to the library call are needed.
  */
 #define LED_PIN        14  /* Data line - wire via 300-500 ohm series resistor */
-#define LED_COUNT      60  /* Number of LEDs on the ring */
-#define LED_BRIGHTNESS 180 /* 0-255; reduce if too intense through the acrylic */
+#define LED_COUNT      120 /* Number of LEDs on the ring */
+#define LED_BRIGHTNESS 220 // 180 /* 0-255; reduce if too intense through the acrylic */
 
 /* Linear actuator */
-#define ACTUATOR_PIN 25   /* relay IN or motor-driver EN pin */
-#define ACTUATOR_MS  5200 /* ms to hold actuator HIGH for full travel        */
+#define ACTUATOR_PIN 15   /* relay IN or motor-driver EN pin */
+#define ACTUATOR_MS  4800 /* ms to hold actuator HIGH for full travel        */
 
 /* Animation timing */
 #define IDLE_PULSE_MS      2000 /* ms for one full pink->blue->pink sine cycle  */
@@ -84,12 +74,6 @@
 #define COUNTDOWN_BLINK_MS 333  /* ms per pink/blue blink during countdown      */
 #define CELEBRATE_CYCLE_MS 3000 /* ms for one full rainbow spin loop            */
 
-/* TODO: Find Juan's MAC address number */
-#if TEST_MODE_MACBOOK_BT
-#define BT_APP_CLIENT_ADDR      "84:2F:57:25:54:DE"
-#else
-#define BT_APP_CLIENT_ADDR      ""
-#endif
 #define BT_APP_CLIENT_NAME      "gender_reveal_app"
 #define BT_POKEBALL_CLIENT_ADDR "B0:CB:D8:E9:77:46"
 #define BT_POKEBALL_CLIENT_NAME "pokeball"
